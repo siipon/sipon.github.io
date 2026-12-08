@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mojahidur Rahman Sipon | Personal Website</title>
+  <meta name="description" content="The personal website of Mojahidur Rahman Sipon — Student, Editor and Digital Marketing enthusiast from Bangladesh.">
+  <meta name="author" content="Mojahidur Rahman Sipon">
+  <meta name="robots" content="index,follow">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Mojahidur Rahman Sipon">
+  <meta property="og:description" content="Student | Editor & Digital Marketing">
+  <meta property="og:image" content="assets/profile.jpg">
+  <meta name="theme-color" content="#11100e">
+  <link rel="canonical" href="">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Mojahidur Rahman Sipon",
+    "image": "assets/profile.jpg",
+    "description": "Student, editor and digital marketing enthusiast from Bangladesh.",
+    "jobTitle": ["Student", "Editor", "Digital Marketing"]
+  }
+  </script>
+  <style>
+    :root { color-scheme: dark; --bg:#0d0d0c; --panel:#171613; --gold:#d7b56d; --muted:#b9b3a6; }
+    * { box-sizing:border-box; }
+    body { margin:0; background:radial-gradient(ellipse at 75% 15%, #292316 0, transparent 35%), var(--bg); color:#f6f2e9; font-family:Arial,Helvetica,sans-serif; }
+    .wrap { width:min(1080px, 92%); margin:auto; }
+    header { padding:26px 0; display:flex; justify-content:space-between; align-items:center; border-bottom:1px solid #ffffff18; }
+    .brand { color:var(--gold); font-weight:700; letter-spacing:.12em; font-size:13px; }
+    nav a { color:#e9e2d3; text-decoration:none; margin-left:22px; font-size:14px; }
+    nav a:hover { color:var(--gold); }
+    .hero { min-height:76vh; display:grid; grid-template-columns:1.05fr .95fr; gap:60px; align-items:center; padding:65px 0; }
+    .eyebrow { color:var(--gold); text-transform:uppercase; letter-spacing:.22em; font-size:12px; font-weight:700; }
+    h1 { font-size:clamp(42px,6vw,72px); line-height:1.04; margin:18px 0; letter-spacing:-.045em; }
+    h1 span { color:var(--gold); }
+    .role { color:#e5dfd3; font-size:clamp(17px,2vw,21px); }
+    .intro { color:var(--muted); line-height:1.8; max-width:510px; margin:22px 0 30px; }
+    .tag { display:inline-block; border:1px solid #d7b56d66; color:var(--gold); border-radius:30px; padding:10px 16px; font-size:13px; }
+    .photo-frame { position:relative; max-width:430px; justify-self:end; }
+    .photo-frame:before { content:""; position:absolute; inset:16px -16px -16px 16px; border:1px solid var(--gold); border-radius:18px; }
+    .photo-frame img { display:block; position:relative; width:100%; max-height:610px; object-fit:cover; object-position:center 35%; border-radius:18px; filter:saturate(.88); }
+    section { padding:55px 0; border-top:1px solid #ffffff18; }
+    h2 { font-size:30px; margin:0 0 18px; }
+    .about { color:var(--muted); line-height:1.9; max-width:720px; }
+    footer { border-top:1px solid #ffffff18; padding:25px 0 35px; color:#938d81; font-size:13px; display:flex; justify-content:space-between; gap:15px; flex-wrap:wrap; }
+    @media(max-width:760px) { header { align-items:flex-start; gap:16px; flex-direction:column; } nav a { margin:0 16px 0 0; } .hero { grid-template-columns:1fr; gap:38px; padding:48px 0; } .photo-frame { justify-self:center; width:min(88%,390px); } }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">MOJAHIDUR RAHMAN SIPON</div>
+      <nav><a href="#home">Home</a><a href="#about">About</a></nav>
+    </header>
+    <main>
+      <div class="hero" id="home">
+        <div>
+          <div class="eyebrow">Personal Website</div>
+          <h1>Mojahidur<br><span>Rahman Sipon</span></h1>
+          <div class="role">Student | Editor &amp; Digital Marketing</div>
+          <p class="intro">Welcome to my personal website. I’m a student from Bangladesh with an interest in editing and digital marketing.</p>
+          <span class="tag">Building my digital identity</span>
+        </div>
+        <div class="photo-frame">
+          <img src="assets/profile.jpg" alt="Portrait of Mojahidur Rahman Sipon">
+        </div>
+      </div>
+      <section id="about">
+        <div class="eyebrow">A little about me</div>
+        <h2>About Me</h2>
+        <p class="about">I’m Mojahidur Rahman Sipon, a student from Bangladesh. I’m interested in editing and digital marketing, and I’m working on developing my skills and building my professional online presence.</p>
+      </section>
+    </main>
+    <footer><span>© <span id="year"></span> Mojahidur Rahman Sipon</span><span>Personal website</span></footer>
+  </div>
+  <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+</body>
+</html>
